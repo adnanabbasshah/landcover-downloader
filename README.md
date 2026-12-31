@@ -2,15 +2,15 @@
 
 A free web app to see and download 10 m land cover for a district anywhere in the world. Nothing to install.
 
-[![The app showing land cover and a chart](images/app_screenshot.png)](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)
+[![The app comparing Lahore in 2016 and 2024](images/app.webp)](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)
 
 **[Open the app](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)**
 
 ## How to use it
 
-1. Choose a country, a district and a year.
-2. Press **Generate Land Cover Chart** to see the area of each class.
-3. Press **Get Land Cover GeoTIFF Download URL** to save the map.
+1. Choose a country, a region and a district.
+2. Choose two years and drag the line on the map to compare them. The chart shows the area of each class in both years.
+3. Under **Download**, save the map of each year as a GeoTIFF.
 
 The classes are water, trees, grass, flooded vegetation, crops, shrub and scrub, built area, bare ground, and snow and ice.
 
