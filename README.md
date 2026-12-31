@@ -1,85 +1,35 @@
-# 🌍 Download Landcover Data for Any Location
-<img width="954" alt="Screenshot 2025-06-02 164855" src="https://github.com/user-attachments/assets/40f940d9-2d20-42be-a5fe-42db13234155" />
+# Land cover data for any location
 
+A free web app to see and download 10 m land cover for a district anywhere in the world. Nothing to install.
 
+[![The app showing land cover and a chart](images/app_screenshot.png)](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)
 
-A powerful, easy-to-use tool to **analyze and download landcover data** anywhere on Earth using the [Dynamic World dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) — built on **Google Earth Engine (GEE)**.
+**[Open the app](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)**
 
-[🚀 Click here to launch the app](https://syedadnanshahn.users.earthengine.app/view/dynamic-world-app)
+## How to use it
 
----
+1. Choose a country, a district and a year.
+2. Press **Generate Land Cover Chart** to see the area of each class.
+3. Press **Get Land Cover GeoTIFF Download URL** to save the map.
 
-## 🔧 Features
+The classes are water, trees, grass, flooded vegetation, crops, shrub and scrub, built area, bare ground, and snow and ice.
 
-✅ **Interactive Map Interface**  
-Select any location on the globe with just a few clicks.
+## Make a map from the file
 
-📊 **Landcover Class Charts**  
-Instantly generate detailed pie and bar charts showing the percentage distribution of landcover classes such as:
-- Forest
-- Cropland
-- Water
-- Built-up
-- Grass
-- Shrubland
-- Barren
-- Snow/Ice
+[`landcover_maps.ipynb`](landcover_maps.ipynb) opens the downloaded GeoTIFF in Python and draws it with the right colours and legend. Denmark and Islamabad are the examples.
 
-📥 **One-Click GeoTIFF Download**  
-Download high-resolution **landcover GeoTIFF files** for your selected area.
+## Data
 
-🗺️ **Multi-level Boundary Selection**  
-Filter and analyze data by:
-- Country
-- District
-- City
+[Dynamic World V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) by Google and the World Resources Institute, made from Sentinel-2 images.
 
-⚡ **Fast, Serverless, and Cloud-Based**  
-Built using **GEE** — no need to install heavy software or datasets locally.
+## Found a problem?
+
+[Open an issue](https://github.com/adnanabbasshah/landcover-downloader/issues).
+
+## License
+
+[MIT](LICENSE)
 
 ---
 
-## 📚 Source Dataset
-
-This app uses the [Dynamic World V1 Dataset by Google & WRI](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1):
-
-> “A near real-time, global land use/land cover dataset at 10m resolution designed for decision-makers and researchers.”
-
----
-
-## 📽️ Demo Video
-
-Check out this short screen recording demo of the tool in action:  
-*(You can upload and embed the video here or link to your LinkedIn post.)*
-
----
-
-## 🎯 Who Is This For?
-
-This tool is perfect for:
-- 🧪 **Researchers** analyzing landcover change and sustainability
-- 🌆 **Urban planners** assessing built-up expansion
-- 🌱 **Environmentalists** studying ecosystems
-- 📖 **Educators** teaching geospatial concepts
-- 💡 **Students** working on geospatial assignments
-
----
-
-## 🙌 Credits
-
-- 👨‍💻 Developed by: [Adnan Abbas Shah](https://github.com/adnanabbasshah)
-- 🛰️ Built with: [Google Earth Engine](https://earthengine.google.com/)
-- 🌐 Dataset: [Dynamic World V1 - Google & WRI](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1)
-
----
-
-## 💬 Feedback & Contributions
-
-Got an idea, feature request, or bug to report?  
-Feel free to [open an issue](https://github.com/adnanabbasshah/Download-Landcover-Data-for-Any-Location/issues) or contribute via pull requests.
-
----
-
-## 🪪 License
-
-This project is open-source and available under the [MIT License](LICENSE).
+By Adnan Abbas Shah · [Portfolio](https://adnanabbasshah.netlify.app) · [Research site](https://adnanabbasshah.github.io) · [More maps and films](https://github.com/adnanabbasshah/visualizations)
